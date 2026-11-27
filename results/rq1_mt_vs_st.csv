@@ -1,0 +1,4 @@
+Task,SingleTask_F1,MultiTask_F1,Delta
+hate_type,0.5675,0.5518,-0.0157
+severity,0.6298,0.6398,0.01
+target,0.5791,0.5855,0.0064

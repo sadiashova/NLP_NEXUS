@@ -1,0 +1,122 @@
+{
+  "BiLSTM_hate_binary": {
+    "val": {
+      "accuracy": 0.7518,
+      "precision": 0.7501,
+      "recall": 0.7426,
+      "macro_f1": 0.7444,
+      "accuracy_std": 0.0031,
+      "precision_std": 0.0029,
+      "recall_std": 0.0063,
+      "macro_f1_std": 0.0052
+    },
+    "test": {
+      "accuracy": 0.7468,
+      "precision": 0.7446,
+      "recall": 0.7383,
+      "macro_f1": 0.7397,
+      "accuracy_std": 0.0027,
+      "precision_std": 0.0007,
+      "recall_std": 0.0068,
+      "macro_f1_std": 0.0055
+    }
+  },
+  "BanglaBERT_ST_hate_binary": {
+    "val": {
+      "accuracy": 0.8043,
+      "precision": 0.8011,
+      "recall": 0.804,
+      "macro_f1": 0.8021
+    },
+    "test": {
+      "accuracy": 0.8043,
+      "precision": 0.8014,
+      "recall": 0.8052,
+      "macro_f1": 0.8025
+    }
+  },
+  "BanglaBERT_ST_hate_type": {
+    "val": {
+      "accuracy": 0.6981,
+      "precision": 0.5576,
+      "recall": 0.6682,
+      "macro_f1": 0.6004
+    },
+    "test": {
+      "accuracy": 0.6992,
+      "precision": 0.5315,
+      "recall": 0.6229,
+      "macro_f1": 0.5675
+    }
+  },
+  "BanglaBERT_ST_severity": {
+    "val": {
+      "accuracy": 0.7116,
+      "precision": 0.6126,
+      "recall": 0.6497,
+      "macro_f1": 0.6253
+    },
+    "test": {
+      "accuracy": 0.7085,
+      "precision": 0.6155,
+      "recall": 0.6589,
+      "macro_f1": 0.6298
+    }
+  },
+  "BanglaBERT_ST_target": {
+    "val": {
+      "accuracy": 0.6709,
+      "precision": 0.5553,
+      "recall": 0.6397,
+      "macro_f1": 0.5808
+    },
+    "test": {
+      "accuracy": 0.6741,
+      "precision": 0.5553,
+      "recall": 0.6398,
+      "macro_f1": 0.5791
+    }
+  },
+  "BanglaBERT_MT_hate_type": {
+    "val": {
+      "accuracy": 0.6955,
+      "precision": 0.5377,
+      "recall": 0.6742,
+      "macro_f1": 0.5866
+    },
+    "test": {
+      "accuracy": 0.6888,
+      "precision": 0.5096,
+      "recall": 0.6309,
+      "macro_f1": 0.5518
+    }
+  },
+  "BanglaBERT_MT_severity": {
+    "val": {
+      "accuracy": 0.7011,
+      "precision": 0.6145,
+      "recall": 0.6526,
+      "macro_f1": 0.6243
+    },
+    "test": {
+      "accuracy": 0.7099,
+      "precision": 0.6288,
+      "recall": 0.6707,
+      "macro_f1": 0.6398
+    }
+  },
+  "BanglaBERT_MT_target": {
+    "val": {
+      "accuracy": 0.6788,
+      "precision": 0.5528,
+      "recall": 0.6426,
+      "macro_f1": 0.5843
+    },
+    "test": {
+      "accuracy": 0.6825,
+      "precision": 0.5535,
+      "recall": 0.6493,
+      "macro_f1": 0.5855
+    }
+  }
+}

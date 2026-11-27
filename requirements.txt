@@ -1,0 +1,27 @@
+## NLP Nexus – Requirements
+
+# Data & ML
+datasets>=2.14.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Deep Learning
+torch>=2.0.0
+torchvision
+
+# Transformers
+transformers>=4.35.0
+accelerate>=0.24.0
+sentencepiece>=0.1.99
+
+# Text / Bangla
+emoji>=2.8.0
+unicodedata2
+
+# Optional: Bangla NLP toolkit
+# bnlp-toolkit>=4.0.0
+
+# Utils
+tqdm

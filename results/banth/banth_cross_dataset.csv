@@ -1,0 +1,4 @@
+Train_Dataset,Test_Dataset,Model,Accuracy,Macro_F1
+BanglaMultiHate (Bangla),BanTH (Banglish Text),LR_char,0.7157,0.4171
+BanglaMultiHate (Bangla),BanTH (Bangla Script col),LR_char,0.6819,0.6547
+BanTH (Banglish),BanglaMultiHate (Bangla),LR_char,0.5637,0.3605
